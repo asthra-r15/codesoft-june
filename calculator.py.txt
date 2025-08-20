@@ -1,0 +1,35 @@
+print("simple calculator")
+num1=float(input("enter first number:"))
+num2=float(input("enter second number:"))
+print("1.Addition")
+print("2.Subtraction")
+print("3.Multiplication")
+print("4.Divison")
+while True:
+   ch=int(input("enter your choice(1,2,3,4):"))
+   if ch==1:
+      print("Addition")
+      c=num1+num2
+      print(num1,'+',num2,':',c)
+   elif ch==2:
+      print("Subtraction")        
+      c=num1-num2
+      print(num1,'-',num2,':',c)
+   elif ch==3: 
+      print("Multiplication")
+      c=num1*num2
+      print(num1,'*',num2,':',c)
+   elif ch==4: 
+      print("Divison")
+      if num2==0:
+         print("invalid denominator")
+      else:
+         c=num1/num2
+         print(num1,'/',num2,':',c)
+   else:
+      print("Invalid choice")
+      again=input("do you want to repeat again?(yes,no):")
+      if again.lower()=='n0':
+         print("Thank You")
+         break
+   
