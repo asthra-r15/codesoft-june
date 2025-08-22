@@ -1,0 +1,26 @@
+print("Rock,Paper,Scissor game!")
+import random
+ch=["rock","paper","scissor"]
+user=input("enter your choice[rock,paper,scissor]: ")
+while True:
+   comp=random.choice(ch)
+   if user==comp:
+      print("It's a tie")
+   elif user=="rock":
+      if comp=="paper":
+         print("computer wins!")
+      elif comp=="scissor":
+         print("You win!")
+   elif user=="paper":
+      if comp=="rock":
+         print("You win!")
+      elif comp=="scissor":
+         print("computer wins!")
+   elif user=="scissor":
+      if comp=="rock":
+         print("computer wins!")
+      elif comp=="paper":
+         print("You win!")
+   again=input("do you want to repeat?[y/n]")
+   if again.lower()!="y":
+      break
